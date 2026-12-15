@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👩‍💻 About Me
 
-<!--
-**bhanugundapureddy/bhanugundapureddy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi! I'm **Bhavya Sri**, a passionate and enthusiastic student interested in technology and programming.
 
-Here are some ideas to get you started:
+🌟 I enjoy learning new technologies, developing creative projects, and improving my coding skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Interests
+- Python Programming
+- Web Development (HTML, CSS, JavaScript)
+- Internet of Things (IoT)
+- Arduino and Embedded Systems
+- Problem Solving
+
+### 🎯 My Goal
+My goal is to become a skilled software developer by continuously learning new technologies and building innovative projects.
+
+### 💻 Technical Skills
+- **Languages:** Python, HTML, CSS, JavaScript
+- **Tools:** VS Code, Arduino IDE
+- **Areas:** Web Development, IoT Projects
+
+### 📫 Contact Me
+- **Email:** bhavyasri7555@gmail.com
+
+✨ *Learning every day, building my future through technology!*
